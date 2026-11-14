@@ -1,5 +1,7 @@
 # 🔥 News
 
+- *2026.11*: Our paper **“Quality-Conditioned Progressive Coding for Resource-Efficient Wireless Video Transmission”** was submitted to **IEEE Transactions on Wireless Communications** and is currently under review.
+- *2026.11*: 🎉 We received the **National Third Prize** in the **2026 “Huawei Cup” 23rd China Post-Graduate Mathematical Contest in Modeling（2026年“华为杯”第二十三届中国研究生数学建模竞赛国家三等奖）**.
 - *2026.09*: 🎉 I was selected for the **2026 China Association for Science and Technology Young Scientific and Technological Talents Development Program - Special Doctoral Initiative（2026年度中国科协青年科技人才培育工程博士生专项计划）**.
 - *2026.07*: Our co-first-authored paper on power-adaptive superposition coding for semantic video transmission is under review at **IEEE Transactions on Wireless Communications**.
 - *2026.03*: 🎉 Our paper **“DS-JSCC: Diffusion-Driven Semantic Joint Source-Channel Coding for Video Transmission”** was accepted by **IEEE ICME 2026 (CCF-B)**.
